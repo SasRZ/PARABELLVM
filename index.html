@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Barrow Deeps visual</title>
 <meta name="claude:search" content="Guía visual en español de la raid Barrow Deeps de 10 jugadores de WoW Forever. Mecánicas por jefe y tareas de tank, healer y DPS, con pestañas y filtro por rol.">
-<style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#15121f"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><style>
 :root{--bg:#f3f2f8;--card:#fff;--ink:#1c1a2b;--mut:#5d5a72;--line:#dddae8;--acc:#6a45c9;--tk:#2464c4;--hl:#17794a;--dp:#b83a34;--warn:#8a5a00;--wbg:#fff3d6}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13111d;--card:#1e1b2c;--ink:#eeecf7;--mut:#aaa6c0;--line:#332f47;--acc:#a98bff;--tk:#6aa6ff;--hl:#4fc98a;--dp:#ff7d73;--warn:#ffd075;--wbg:#33270f;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#13111d;--card:#1e1b2c;--ink:#eeecf7;--mut:#aaa6c0;--line:#332f47;--acc:#a98bff;--tk:#6aa6ff;--hl:#4fc98a;--dp:#ff7d73;--warn:#ffd075;--wbg:#33270f;color-scheme:dark}
@@ -45,4 +45,4 @@ document.querySelectorAll('.nota[data-n]').forEach(function(n){var k=n.dataset.n
 try{old=localStorage.getItem('rl-nota-'+k)||''}catch(e){}
 function show(t){t=t.trim();box.textContent=t||(old?'Nota anterior, solo en este móvil (cópiala en «Editar nota»):\n'+old:'Sin notas todavía.');box.classList.toggle('vacia',!t)}
 fetch('notas/'+k+'.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(show).catch(function(){box.textContent='No se han podido cargar las notas. Recarga la página.'})})})();
-</script><script>document.addEventListener('click',function(e){if(e.target.classList.contains('face'))e.target.classList.toggle('big')});</script></body></html>
+</script><script>document.addEventListener('click',function(e){if(e.target.classList.contains('face'))e.target.classList.toggle('big')});</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>
