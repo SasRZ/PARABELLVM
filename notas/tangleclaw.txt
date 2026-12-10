@@ -1,0 +1,1 @@
+Los adds del totem de tierra caen al matar al totem por lo que no se les pega.
