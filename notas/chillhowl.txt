@@ -1,1 +1,3 @@
 Empezar por un costado de la sala e ir moviendo al boss al borde de los charcos que vaya dejando.
+
+Con DBM usar /range 5 
