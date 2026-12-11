@@ -1,3 +1,8 @@
 Empezar por un costado de la sala e ir moviendo al boss al borde de los charcos que vaya dejando.
 
 Con DBM usar /range 5 
+
+Usar target de target (o de focus) para la bola de nieve, asi sabes que va para ti y la puedes esquivar. Hace 3k de daño.
+
+El atraer alejarse a 20yds
+
